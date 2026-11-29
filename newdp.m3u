@@ -47,15 +47,16 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5vXsq9CpTXcPBeTq9-UoXVx4O88Weow6yc3JDWPO5NvyjUqJ4Ug-uEG1e&s=10 " group-title=" ",  Barcelona ‣ Deportivo
+#EXTINF:-1 tvg-logo="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGsjSusR7VFHU3Kl3NA3xSaH8ktxZLfshyufnvdB-VGQ&s " group-title=" ",  Santos ‣ Vitória
 #DPLUS-SHOW
-#DPLUS-TIME:2026-11-29,20:30-23:00
-#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/coruna-barce-laliga.flv
-#DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
-#DPLUS-LINK:  Premier Sports | go:pre1
-#DPLUS-LINK:  Live 3 | https://mtv-ply.blogspot.com/p/j.html?url=https://hwyypull.ncctrials.com/live/stream-551893_lhd.m3u8&m=1
-#DPLUS-LINK: Live 4 | https://sporrtsonline.top/channels/pt/eleven2.php
+#DPLUS-TIME:2026-11-30,00:00-03:20
+#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel24.flv
+#DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/j.html?url=https://hwyypull.ncctrials.com/live/stream-663582_lhd.m3u8&m=1
+#DPLUS-LINK:  Live 3 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel24.meu8
+#DPLUS-LINK: Live 4 | https://sporrtsonline.top/channels/bra/br3.php
 #DPLUS-LINK: More Live |go:fbl
+
+
 
 
 #EXTINF:-1 tvg-logo="  https://ssl.gstatic.com/onebox/media/sports/videos/vita/c8CdOy6To39a_0Y0_768x432.jpg " group-title=" ",  Arsenal ‣ Man City 
