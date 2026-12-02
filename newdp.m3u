@@ -6,13 +6,13 @@
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxM_1jyM96uM5auzIVikt53gHxnBGR4bLNR5BhSu3Gpw&s=10" ,  English HD
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-02,19:15-21:55
+#DPLUS-TIME:2026-12-05,19:15-21:55
 https://www.totalsports.sjstreams.live/?id=9624884&m=1
 
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxM_1jyM96uM5auzIVikt53gHxnBGR4bLNR5BhSu3Gpw&s=10" ,  Super League
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-02,19:15-21:55
+#DPLUS-TIME:2026-12-05,19:15-21:55
 https://dplus25.blogspot.com/p/l88.html
 
 
@@ -36,12 +36,18 @@ https://dplus25.blogspot.com/p/l99.html
 
 
 
-#EXTINF:-1 tvg-logo="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEpgEq5-I1nC70WtMSOedH5n4htYbuXiD2Qd_RPVwIaQ&s=10  " group-title="loading ",  Real Madrid ‣ Alaves
+#EXTINF:-1 tvg-logo="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgq98ifgE7U8S0XnD8YpCCoFBkUX8Su80jMZEUa7TRfWVsSejlcOFWU3Vy&s=10  " group-title="loading ",  Premier League
 #DPLUS-SHOW
-#DPLUS-TIME:2026-11-29,00:00-01:00
+#DPLUS-TIME:2026-12-00,45:00-04:30
 https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 
 
+
+#EXTINF:-1 tvg-logo="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgq98ifgE7U8S0XnD8YpCCoFBkUX8Su80jMZEUa7TRfWVsSejlcOFWU3Vy&s=10 " group-title=" ",  Premier League
+#DPLUS-SHOW
+#DPLUS-TIME:2026-12-03,00:45-04:30
+#DPLUS-LINK: Watch Live | go:fbl
+#DPLUS-LINK: More Live |go:fbl
 
 
 
