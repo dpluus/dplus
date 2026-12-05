@@ -51,23 +51,48 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH0hIxNU1RmLXZlQ4z94hq3qDYGy2ufgXOjxDI4_BHgg&s " group-title=" ",  Santos ‣ Botafogo
+#EXTINF:-1 tvg-logo="  https://ssl.gstatic.com/onebox/media/sports/videos/vita/I-ETC6zpPnzk3QXf_768x432.jpg " group-title=" ",  Chelsea ‣ Liverpool
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-03,00:00-08:30
-#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live2.streamhaulcdn.com/livecdn/channel-12.m3u8?auth_key%3D3000001796257374-0-0-27bbf5261729da41221ec0f3a55cac8b&m=1
-#DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://hwyypull.ncctrials.com/live/stream-9995127_lhd.flv
-#DPLUS-LINK: Live 3 | https://sporrtsonline.top/channels/bra/br1.php
+#DPLUS-TIME:2026-12-05,17:45-20:05
+#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/che-liv-prem.flv
+#DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel1.flv
+#DPLUS-LINK:  TNT Sports | go:tnt1
+#DPLUS-LINK:  TNT iOS | go:tnt1i
+#DPLUS-LINK: Live 3 | https://mtv-ply.blogspot.com/p/clp.html?url=https://hwyypull.ncctrials.com/live/stream-9995127_lhd.flv
+#DPLUS-LINK: Live 4 | https://sporrtsonline.top/channels/bra/br1.php
+#DPLUS-LINK: More Live |go:fbl
+
+
+#EXTINF:-1 tvg-logo="  https://ssl.gstatic.com/onebox/media/sports/videos/vita/M3alvpWcy2sDDNkg_768x432.jpg " group-title=" ",  Man Utd ‣ Coventry
+#DPLUS-SHOW
+#DPLUS-TIME:2026-12-05,20:15-22:35
+#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/mun-cov-prem-ram.flv
+#DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel1.flv
+#DPLUS-LINK:  Star Sports | 
+#DPLUS-LINK: Live 3 | https://mtv-ply.blogspot.com/p/clp.html?url=https://hwyypull.ncctrials.com/live/stream-9995127_lhd.flv
+#DPLUS-LINK: Live 4 | https://sporrtsonline.top/channels/bra/br1.php
+#DPLUS-LINK: More Live |go:fbl
+
+
+#EXTINF:-1 tvg-logo=" https://ssl.gstatic.com/onebox/media/sports/videos/vita/MQMF-zZC5_j_1Ezd_768x432.jpg " group-title=" ",  Man City ‣ Brentford
+#DPLUS-SHOW
+#DPLUS-TIME:2026-12-06,01:15-03:45
+#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/bre-mnc-prem.flv
+#DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel1.flv
+#DPLUS-LINK:  Star Sports | 
+#DPLUS-LINK: Live 3 | https://mtv-ply.blogspot.com/p/clp.html?url=https://hwyypull.ncctrials.com/live/stream-9995127_lhd.flv
+#DPLUS-LINK: Live 4 | https://sporrtsonline.top/channels/bra/br1.php
 #DPLUS-LINK: More Live |go:fbl
 
 
 
 
-#EXTINF:-1 tvg-logo="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaYyLOCE2qm_CItFnhAkg_piS9iGahj0dLUgNTHwJG5g&s " group-title=" ",  Barcelona ‣ Atlético
+#EXTINF:-1 tvg-logo="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaYyLOCE2qm_CItFnhAkg_piS9iGahj0dLUgNTHwJG5g&s " group-title=" ",  Barcelona ‣ Celta
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-03,01:45-04:30
-#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/barce-atm-laliga.flv
+#DPLUS-TIME:2026-12-06,01:15-03:45
+#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/barce-celta-laliga.flv
 #DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-#DPLUS-LINK: Premiere Sports | go:pre2
+#DPLUS-LINK: beIN Sports | go:be2a
 #DPLUS-LINK:  Live 3 | https://mtv-ply.blogspot.com/p/j.html?url=https://hwyypull.ncctrials.com/live/stream-758611_lhd.m3u8&m=1
 #DPLUS-LINK: Live 4 | https://sporrtsonline.top/channels/pt/eleven1.php
 #DPLUS-LINK: More Live |go:fbl
@@ -317,4 +342,3 @@ https://mtv-ply.blogspot.com/p/clp.html?url=https://live.msnetworks.net/ptv-spor
 
 #EXTINF:-1 tvg-logo=" " "group-title="10c" ,  Ten Sports 
 https://mtv-ply.blogspot.com/p/clp.html?url=https://live.msnetworks.net/ten-sports/master.m3u8
-
