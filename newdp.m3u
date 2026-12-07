@@ -69,8 +69,7 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 #DPLUS-TIME:2026-12-06,20:30-23:00
 #DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/athle-real-laliga.flv
 #DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
-#DPLUS-LINK: beIN Sports | go:be2a
-#DPLUS-LINK: Premiere Sports | go:pre1
+#DPLUS-LINK: beIN Sports | go:be2a#DPLUS-LINK: Premiere Sports | go:pre1
 #DPLUS-LINK:  Live 3 | https://mtv-ply.blogspot.com/p/j.html?url=https://hwyypull.ncctrials.com/live/stream-613431_lhd.flv
 #DPLUS-LINK: Live 4 | https://sporrtsonline.top/channels/pt/eleven2.php
 #DPLUS-LINK: More Live |go:fbl
@@ -83,8 +82,8 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 #DPLUS-TIME:2026-12-07,01:15-04:00
 #DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/atm-betis-laliga.flv
 #DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
-#DPLUS-LINK: beIN Sports | go:be2a
-#DPLUS-LINK: Premiere Sports | go:pre1
+#DPLUS-LINK: beIN Sports | go:be2a#DPLUS-LINK: Premiere Sports | go:pre1
+
 #DPLUS-LINK: Live 3 | https://sporrtsonline.top/channels/pt/eleven1.php
 #DPLUS-LINK: More Live |go:fbl
 
@@ -180,8 +179,8 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1
 
 #EXTINF:-1 tvg-logo=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAiM3FygKbCtmJbZyk-Q2nDl8UDJs1h28gMOwHIDs8vQGN6AZSQZTIg3dX&s=10" group-title="fn2", Fancode 2
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
 
 
 #EXTINF:-1 tvg-logo=" https://tv-guide-listings.co.uk/logosNew/tnt-sports-1.png" group-title="tnt1", TNT SPORTS 1
