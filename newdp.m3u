@@ -152,6 +152,7 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 #DPLUS-TIME:2026-12-07,16:45-23:59
 #DPLUS-LINK: T Sports |go:tsp
 #DPLUS-LINK:  Willow Cricket 1 | go:willow1 
+#DPLUS-LINK: Euro Sports |go:eu
 #DPLUS-LINK:  Willow Cricket 2 | go:tr1 
 #DPLUS-LINK:Fancode Live |go:fn2
 #DPLUS-LINK:Cricbuzz | https://freecdn.st/hembedplayer/csstream5/1/960/540
@@ -322,6 +323,13 @@ https://otte.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/vwq77hfgzw/o
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+
+
+
+#EXTINF:-1 tvg-logo=" " group-title="eu", Euro Sport 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
+https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 
 
 
