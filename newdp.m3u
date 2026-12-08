@@ -6,13 +6,13 @@
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxM_1jyM96uM5auzIVikt53gHxnBGR4bLNR5BhSu3Gpw&s=10" ,  English HD
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-06,19:15-21:55
+#DPLUS-TIME:2026-12-12,19:15-21:59
 https://www.totalsports.sjstreams.live/?id=9624884&m=1
 
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxM_1jyM96uM5auzIVikt53gHxnBGR4bLNR5BhSu3Gpw&s=10" ,  Super League
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-06,19:15-21:55
+#DPLUS-TIME:2026-12-12,19:15-21:59
 https://dplus25.blogspot.com/p/l88.html
 
 
@@ -36,9 +36,9 @@ https://dplus25.blogspot.com/p/l99.html
 
 
 
-#EXTINF:-1 tvg-logo="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgq98ifgE7U8S0XnD8YpCCoFBkUX8Su80jMZEUa7TRfWVsSejlcOFWU3Vy&s=10  " group-title="loading ",  Premier League
+#EXTINF:-1 tvg-logo="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq8HKsIFylqxdJFCO9Uos1NDI6PT5g2awjwgKcNK2L42yNBH_l4aiNv1hj&s=10  " group-title="loading ",  Champions League
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-03,00:00-00:44
+#DPLUS-TIME:2026-12-08,23:45-01:15
 https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 
 
@@ -51,12 +51,11 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="  https://ssl.gstatic.com/onebox/media/sports/videos/vita/CzBpNNG-tjQWmD-1_768x432.jpg " group-title=" ",  Arsenal ‣ Tottenham
+#EXTINF:-1 tvg-logo="  https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030725/1796633673637861_UCL_26_Barcelona_vs_Man-City_DDT_landscape_thumb.jpg " group-title=" ",  Barcelona ‣ Man City
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-06,21:45-00:15
-#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/tot-ars-prem-ram.flv
+#DPLUS-TIME:2026-12-09,01:15-04:30
+#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/barce-mnc-c1.flv#DPLUS-LINK:  Sony Sports | https://sonucdn-v3.pages.dev/star?id=STEN2
 #DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-#DPLUS-LINK:  Star Sports | https://sonucdn-v3.pages.dev/star?id=ST1HD
 #DPLUS-LINK: Live 3 | https://mtv-ply.blogspot.com/p/clp.html?url=https://hwyypull.ncctrials.com/live/stream-746673_lhd.flv
 #DPLUS-LINK: Live 4 | https://sporrtsonline.top/channels/pt/eleven1.php
 #DPLUS-LINK: More Live |go:fbl
@@ -64,32 +63,29 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI3PACuWqkE6sMLS5zPiGxkLAGmCK5eQ9TeBDti5RPMFWi5J7FH4HB4I8M&s=10 " group-title=" ",  Real Madrid ‣ Athletic Club
+#EXTINF:-1 tvg-logo="  https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796132218065608_UCL26_MD6_Aston-Villa_vs_PSG_promo_Tonight_landscape_thumb.jpg " group-title=" ",  Aston Villa ‣ PSG
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-06,20:30-23:00
-#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/athle-real-laliga.flv
-#DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
-#DPLUS-LINK: beIN Sports | go:be2a#DPLUS-LINK: Premiere Sports | go:pre1
-#DPLUS-LINK:  Live 3 | https://mtv-ply.blogspot.com/p/j.html?url=https://hwyypull.ncctrials.com/live/stream-613431_lhd.flv
+#DPLUS-TIME:2026-12-09,01:15-04:30
+#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/aston-psg-c1.flv
+#DPLUS-LINK:  TNT Sports | go:tnt1
+#DPLUS-LINK:  TNT Sports | go:tnt1i
+#DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel15.m3u8 
+#DPLUS-LINK:  Live 3 | https://mtv-ply.blogspot.com/p/j.html?url=https://hwyypull.ncctrials.com/live/stream-707243_lhd.flv
+#DPLUS-LINK: Live 4 | https://sporrtsonline.top/channels/pt/eleven3.php
+#DPLUS-LINK: More Live |go:fbl
+
+
+
+
+#EXTINF:-1 tvg-logo="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIfJUs4GZphTe2fhgqAOwgBW911JFzW1c6G1Q325w8PNZPkKXEjamzOzo&s=10 " group-title=" ",  Man Utd ‣ RB Leipzig
+#DPLUS-SHOW
+#DPLUS-TIME:2026-12-09,01:15-04:30
+#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/mun-leip-c1.flv
+#DPLUS-LINK:  TNT Sports | go:tnt2
+#DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel16.m3u8
+#DPLUS-LINK: Live 3 | https://mtv-ply.blogspot.com/p/j.html?url=https://hwyypull.ncctrials.com/live/stream-557437_lhd.flv
 #DPLUS-LINK: Live 4 | https://sporrtsonline.top/channels/pt/eleven2.php
 #DPLUS-LINK: More Live |go:fbl
-
-
-
-
-#EXTINF:-1 tvg-logo="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShSiQMa7NxEJexsUWBAaMr8zR9AfA7cs3fp23P6KfZJA&s=10 " group-title=" ",  Atlético Madrid ‣ Real Betis
-#DPLUS-SHOW
-#DPLUS-TIME:2026-12-07,01:15-04:00
-#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/atm-betis-laliga.flv
-#DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
-#DPLUS-LINK: beIN Sports | go:be2a#DPLUS-LINK: Premiere Sports | go:pre1
-
-#DPLUS-LINK: Live 3 | https://sporrtsonline.top/channels/pt/eleven1.php
-#DPLUS-LINK: More Live |go:fbl
-
-
-
-
 
 
 
@@ -151,8 +147,7 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 #DPLUS-SHOW
 #DPLUS-TIME:2026-12-07,16:45-23:59
 #DPLUS-LINK: T Sports |go:tsp
-#DPLUS-LINK:  Willow Cricket 1 | go:willow1 
-#DPLUS-LINK: Euro Sports |go:eu
+#DPLUS-LINK:  Willow Cricket 1 | go:willow1 #DPLUS-LINK: Euro Sports |go:eu
 #DPLUS-LINK:  Willow Cricket 2 | go:tr1 
 #DPLUS-LINK:Fancode Live |go:fn2
 #DPLUS-LINK:Cricbuzz | https://freecdn.st/hembedplayer/csstream5/1/960/540
@@ -323,9 +318,6 @@ https://otte.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/vwq77hfgzw/o
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-
-
-
 #EXTINF:-1 tvg-logo=" " group-title="eu", Euro Sport 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
