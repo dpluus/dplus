@@ -38,7 +38,7 @@ https://dplus25.blogspot.com/p/l99.html
 
 #EXTINF:-1 tvg-logo="  https://images.squarespace-cdn.com/content/v1/63becd303aee236fcf26d494/1673449032683-MWJPH9RMLFS9VAUD2MJK/CL_Trophy_Bumper_2.gif?format=1500w  " group-title="loading ",  Champions League
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-08,22:45-01:15
+#DPLUS-TIME:2026-12-09,23:45-01:15
 https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 
 
@@ -49,6 +49,18 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 #DPLUS-LINK: Watch Live | go:fbl
 #DPLUS-LINK: More Live |go:fbl
 
+
+
+#EXTINF:-1 tvg-logo="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIMIvUpyJrWEaNXQCnr8ziy5VWAXhVdyWg_MvpBhGxFotQwSTZZLyJFDwV&s=10 " group-title=" ",  Real Betis ‣ Como
+#DPLUS-SHOW
+#DPLUS-TIME:2026-12-09,23:00-01:15
+#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/betis-como-c1.flv
+#DPLUS-LINK:  TNT Sports | go:tnt3
+#DPLUS-LINK:  Sony Sports | https://sonucdn-v3.pages.dev/star?id=STEN1
+#DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+#DPLUS-LINK: Live 3 | https://mtv-ply.blogspot.com/p/clp.html?url=https://hwyypull.ncctrials.com/live/stream-746673_lhd.flv
+#DPLUS-LINK: Live 4 | https://sporrtsonline.top/channels/pt/eleven1.php
+#DPLUS-LINK: More Live |go:fbl
 
 
 #EXTINF:-1 tvg-logo="  https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030725/1796633673637861_UCL_26_Barcelona_vs_Man-City_DDT_landscape_thumb.jpg " group-title=" ",  Barcelona ‣ Man City
