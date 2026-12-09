@@ -63,10 +63,13 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 #DPLUS-LINK: More Live |go:fbl
 
 
-#EXTINF:-1 tvg-logo="  https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030725/1796633673637861_UCL_26_Barcelona_vs_Man-City_DDT_landscape_thumb.jpg " group-title=" ",  Barcelona ‣ Man City
+#EXTINF:-1 tvg-logo="  https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796132866228608_UCL26_MD6_Arsenal_vs_Real-Madrid_promo_Tonight_landscape_thumb.jpg " group-title=" ",  Arsenal ‣ Real Madrid
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-09,01:15-04:30
-#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/barce-mnc-c1.flv#DPLUS-LINK:  Sony Sports | https://sonucdn-v3.pages.dev/star?id=STEN2
+#DPLUS-TIME:2026-12-10,01:15-04:30
+#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/ars-real-c1.flv
+#DPLUS-LINK:  TNT Sports | go:tnt1
+#DPLUS-LINK:  TNT Sports | go:tnt1i
+#DPLUS-LINK:  Sony Sports | https://sonucdn-v3.pages.dev/star?id=STEN2
 #DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 #DPLUS-LINK: Live 3 | https://mtv-ply.blogspot.com/p/clp.html?url=https://hwyypull.ncctrials.com/live/stream-746673_lhd.flv
 #DPLUS-LINK: Live 4 | https://sporrtsonline.top/channels/pt/eleven1.php
@@ -75,28 +78,27 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="  https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796132218065608_UCL26_MD6_Aston-Villa_vs_PSG_promo_Tonight_landscape_thumb.jpg " group-title=" ",  Aston Villa ‣ PSG
+#EXTINF:-1 tvg-logo="  https://thumbor.prod.vidiocdn.com/2seIDoxYZhTpUFm6lDu-HG1IlVA=/960x576/filters:quality(70)/vidio-media-production/uploads/livestreaming/schedule/mobile_headline_image/5487845/dortmund-vs-inter-uefa-champions-league-4db6d1.png " group-title=" ",  Dortmund ‣ Inter
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-09,01:15-04:30
-#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/aston-psg-c1.flv
-#DPLUS-LINK:  TNT Sports | go:tnt1
-#DPLUS-LINK:  TNT Sports | go:tnt1i
-#DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel15.m3u8 
-#DPLUS-LINK:  Live 3 | https://mtv-ply.blogspot.com/p/j.html?url=https://hwyypull.ncctrials.com/live/stream-707243_lhd.flv
+#DPLUS-TIME:2026-12-10,01:15-04:30
+#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/dort-inter-c1.flv
+#DPLUS-LINK:  Sony Sports |  https://sonucdn-v3.pages.dev/star?id=STEN5
+#DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel6.m3u8 
+#DPLUS-LINK:  Live 3 | https://mtv-ply.blogspot.com/p/j.html?url=https://hwyypull.ncctrials.com/live/stream-233888_lhd.flv
 #DPLUS-LINK: Live 4 | https://sporrtsonline.top/channels/pt/eleven3.php
 #DPLUS-LINK: More Live |go:fbl
 
 
 
 
-#EXTINF:-1 tvg-logo="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIfJUs4GZphTe2fhgqAOwgBW911JFzW1c6G1Q325w8PNZPkKXEjamzOzo&s=10 " group-title=" ",  Man Utd ‣ RB Leipzig
+#EXTINF:-1 tvg-logo="  https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796133596773608_UCL26_MD6_Liverpool_vs_Porto_promo_Tonight_landscape_thumb.jpg " group-title=" ",  Liverpool ‣ Porto
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-09,01:15-04:30
-#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/mun-leip-c1.flv
+#DPLUS-TIME:2026-12-10,01:15-04:30
+#DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/liv-porto-c1.flv
 #DPLUS-LINK:  TNT Sports | go:tnt2
-#DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel16.m3u8
-#DPLUS-LINK: Live 3 | https://mtv-ply.blogspot.com/p/j.html?url=https://hwyypull.ncctrials.com/live/stream-557437_lhd.flv
-#DPLUS-LINK: Live 4 | https://sporrtsonline.top/channels/pt/eleven2.php
+#DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
+#DPLUS-LINK: Live 3 | https://mtv-ply.blogspot.com/p/j.html?url=https://hwyypull.ncctrials.com/live/stream-551893_lhd.flv
+#DPLUS-LINK: Live 4 | https://sportsonliinne.click/channels/pt/sporttv5.php
 #DPLUS-LINK: More Live |go:fbl
 
 
