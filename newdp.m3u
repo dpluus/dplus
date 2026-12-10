@@ -23,6 +23,14 @@ https://dplus25.blogspot.com/p/l99.html
 
 
 
+#EXTINF:-1 tvg-id="amzn1.dv.gti.c6003fc8-ce33-4c81-9aa6-5089db6c82b2" tvg-name=" Malayalam " tvg-logo="https://i.ytimg.com/vi/briFPwg1lTA/hq720.jpg" group-title="SonyLIV", Malayalam 
+#DPLUS-SHOW
+#DPLUS-TIME:2026-12-10,16:45-19:10
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0deaad7e7ee0944d0e02da0c78475cc9:95e2a5a89d30addacab1abc6bd775144
+https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/e4iomjs1ov/out/v1/523fd3616e3a4593b197e7622e566da8/cenc.mpd
 
 
 
