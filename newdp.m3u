@@ -23,27 +23,6 @@ https://dplus25.blogspot.com/p/l99.html
 
 
 
-#EXTINF:-1 tvg-id="amzn1.dv.gti.c6003fc8-ce33-4c81-9aa6-5089db6c82b2" tvg-name=" Malayalam " tvg-logo="https://i.ytimg.com/vi/briFPwg1lTA/hq720.jpg" group-title="SonyLIV", Malayalam 
-#DPLUS-SHOW
-#DPLUS-TIME:2026-12-10,16:45-19:10
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0deaad7e7ee0944d0e02da0c78475cc9:95e2a5a89d30addacab1abc6bd775144
-https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/e4iomjs1ov/out/v1/523fd3616e3a4593b197e7622e566da8/cenc.mpd
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/briFPwg1lTA/hq720.jpg " ,  Outside India 
-#DPLUS-SHOW
-#DPLUS-TIME:2026-12-10,16:45-19:10
-https://mtv-ply.blogspot.com/p/clp.html?url=https://live05.yefpwmc.app/live/41943555_tsc.flv&m=1
-
-
-
-
-
-
 
 
 
@@ -171,10 +150,10 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8S0ein5nmceNduwiqAmWU4-lGAQnpPDKUIc_WheVU2w&s=10" group-title=" ", Bangladesh ‣ South Africa 
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-07,16:45-23:59
+#DPLUS-TIME:2026-12-10,21:15-02:00
 #DPLUS-LINK: T Sports |go:tsp
-#DPLUS-LINK:  Willow Cricket 1 | go:willow1 #DPLUS-LINK: Euro Sports |go:eu
-#DPLUS-LINK:  Willow Cricket 2 | go:tr1 
+#DPLUS-LINK:  Willow Cricket  | go:tr1
+#DPLUS-LINK: Euro Sports |go:eu 
 #DPLUS-LINK:Fancode Live |go:fn2
 #DPLUS-LINK:Cricbuzz | https://freecdn.st/hembedplayer/csstream5/1/960/540
 #DPLUS-LINK: Sky Sports |go:skycri
@@ -296,7 +275,7 @@ https://mtv-ply.blogspot.com/p/clp.html?url=https://live.msnetworks.net/a-sports
 
 
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/T_Sports_logo.svg/1280px-T_Sports_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" "group-title="tsp" ,  T Sports 
-https://tvsen5.aynaott.com/TnMn5kZz8/index.mpd
+https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.mpd
 
 
 #EXTINF:-1 tvg-logo="https://www.sportspro.com/wp-content/uploads/2023/03/bein-edit-2.png" ,  beIN Sports 
