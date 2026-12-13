@@ -1,7 +1,34 @@
 #EXTM3U
 
 
+#EXTINF:-1 tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/VideoOnDemandTVImage/1796888064_540x302.jpg", India ‣ Sri Lanka 
+#DPLUS-SHOW
+#DPLUS-TIME:2026-12-13,11:00-13:40 
+https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 
+#EXTINF:-1 tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/VideoOnDemandTVImage/1796888064_540x302.jpg", India ‣ Sri Lanka 
+#DPLUS-SHOW
+#DPLUS-TIME:2026-12-13,13:40-02:30
+#DPLUS-LINK:TNT Sports| go:tnt2
+#DPLUS-LINK: Willow Sports | go:willow
+#DPLUS-LINK: Willow Cricbuzz | go:tr1
+#DPLUS-LINK: Cricbuzz HD | https://dplus25.blogspot.com/p/ss6.html
+#DPLUS-LINK:Live 2| https://dplus25.blogspot.com/p/ss5.html
+#DPLUS-LINK:Live 3| https://dplus25.blogspot.com/p/ss4.html
+#DPLUS-LINK:Live 4| https://dplus25.blogspot.com/p/ss3.html
+#DPLUS-LINK:Live 5| https://dplus25.blogspot.com/p/ss2_28.html
+
+
+
+
+#EXTINF:-1 tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/VideoOnDemandTVImage/1796888064_540x302.jpg", Star India Only 
+#DPLUS-SHOW
+#DPLUS-TIME:2026-12-13,13:40-02:30
+#DPLUS-LINK: Star English |https://sonucdn-v3.pages.dev/star?id=E2HD
+#DPLUS-LINK: Star Hindi| https://sonucdn-v3.pages.dev/star?id=H2HD
+#DPLUS-LINK: Star Tamil| https://sonucdn-v3.pages.dev/star?id=TL2HD
+#DPLUS-LINK: Star Telugu | https://sonucdn-v3.pages.dev/star?id=TU2HD
+#DPLUS-LINK: Star Kannada | https://sonucdn-v3.pages.dev/star?id=KA2SD
 
 
 
@@ -16,10 +43,7 @@ https://dplus25.blogspot.com/p/l99.html
 
 
 
-#EXTINF:-1 tvg-logo="  https://images.squarespace-cdn.com/content/v1/63becd303aee236fcf26d494/1673449032683-MWJPH9RMLFS9VAUD2MJK/CL_Trophy_Bumper_2.gif?format=1500w  " group-title="loading ",  Champions League
-#DPLUS-SHOW
-#DPLUS-TIME:2026-12-09,23:45-01:15
-https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
+
 
 
 
@@ -81,29 +105,7 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029839/179551441961579_NZ_vs_IND_2nd_Test_Day1_landscape_thumb.jpg", India ‣ New Zealand 
-#DPLUS-SHOW
-#DPLUS-TIME:2026-11-27,03:00-11:30
-#DPLUS-LINK:TNT Sports| go:tnt1
-#DPLUS-LINK: Willow Cricbuzz | go:willow1
-#DPLUS-LINK: Cricbuzz HD | https://dplus25.blogspot.com/p/ss6.html
-#DPLUS-LINK:Live 2| https://dplus25.blogspot.com/p/ss5.html
-#DPLUS-LINK:Live 3| https://dplus25.blogspot.com/p/ss4.html
-#DPLUS-LINK:Live 4| https://dplus25.blogspot.com/p/ss3.html
-#DPLUS-LINK:Live 5| https://dplus25.blogspot.com/p/ss2_28.html
-#DPLUS-LINK: Willow Sports | go:willow
 
-
-
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029839/179551441961579_NZ_vs_IND_2nd_Test_Day1_landscape_thumb.jpg", SONY India Only 
-#DPLUS-SHOW
-#DPLUS-TIME:2026-11-27,03:00-11:30
-#DPLUS-LINK:Sony English |https://sonucdn-v3.pages.dev/star?id=STEN1
-#DPLUS-LINK: Sony Hindi| https://sonucdn-v3.pages.dev/star?id=STEN3
-#DPLUS-LINK: Sony Tamil| https://sonucdn-v3.pages.dev/star?id=STENT
-#DPLUS-LINK:Sony Telugu | https://sonucdn-v3.pages.dev/star?id=STENTU
-#DPLUS-LINK:Sony Kannada | https://sonucdn-v3.pages.dev/star?id=STENK
-#DPLUS-LINK:Sony English | https://sonucdn-v3.pages.dev/star?id=STEN5
 
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030207/1795843968653579_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_Promo_Today_landscape_thumb.jpg" group-title=" ",  Final 🏆 
@@ -134,10 +136,10 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8S0ein5nmceNduwiqAmWU4-lGAQnpPDKUIc_WheVU2w&s=10" group-title=" ", Bangladesh ‣ South Africa 
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-12,21:15-02:00
+#DPLUS-TIME:2026-12-13,21:15-02:00
 #DPLUS-LINK: T Sports |go:tsp
-#DPLUS-LINK:  Willow Cricket  | go:tr1#DPLUS-LINK: Euro Sports |go:eu
- 
+#DPLUS-LINK:  Willow Cricket  | go:tr2   #DPLUS-LINK: Euro Sports |go:eu
+  
 #DPLUS-LINK:Fancode Live |go:fn2
 #DPLUS-LINK:Cricbuzz | https://freecdn.st/hembedplayer/csstream5/1/960/540
 #DPLUS-LINK: Sky Sports |go:skycri
