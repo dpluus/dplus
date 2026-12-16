@@ -3,15 +3,14 @@
 
 #EXTINF:-1 tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968850791020x576.jpg", India ‣ Sri Lanka 
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-16,11:00-13:40 
+#DPLUS-TIME:2026-12-19,11:00-13:40 
 https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968850791020x576.jpg", India ‣ Sri Lanka 
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-16,13:40-02:30 
-#DPLUS-LINK: Willow Sports | go:tnt1i 
-#DPLUS-LINK:TNT Sports| go:tnt1 
+#DPLUS-TIME:2026-12-19,13:40-02:30  
+#DPLUS-LINK:TNT Sports| go:tnt3 
 #DPLUS-LINK: Willow Cricbuzz | go:tr1
 #DPLUS-LINK: Cricbuzz HD | https://freecdn.st/hembedplayer/csstream1/1/960/540
 #DPLUS-LINK:Live 2| https://dplus25.blogspot.com/p/ss5.html
@@ -24,7 +23,7 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 
 #EXTINF:-1 tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968850791020x576.jpg", Star India Only 
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-16,13:40-02:30
+#DPLUS-TIME:2026-12-19,13:40-02:30
 #DPLUS-LINK: Star English |https://sonucdn-v3.pages.dev/star?id=E2HD
 #DPLUS-LINK: Star Hindi| https://sonucdn-v3.pages.dev/star?id=H2HD
 #DPLUS-LINK: Star Tamil| https://sonucdn-v3.pages.dev/star?id=TL2HD
