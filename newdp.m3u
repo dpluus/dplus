@@ -307,7 +307,7 @@ https://mtv-ply.blogspot.com/p/clp.html?url=https://live.msnetworks.net/a-sports
 
 
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/T_Sports_logo.svg/1280px-T_Sports_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" "group-title="tsp" ,  T Sports 
-https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.mpd
+https://tvsen6.aynaott.com/KGdZEdA7qzsdtjAd/index.mpd
 
 
 #EXTINF:-1 tvg-logo="https://www.sportspro.com/wp-content/uploads/2023/03/bein-edit-2.png" ,  beIN Sports 
@@ -369,3 +369,7 @@ https://mtv-ply.blogspot.com/p/clp.html?url=https://live.msnetworks.net/ptv-spor
 
 #EXTINF:-1 tvg-logo=" " "group-title="10c" ,  Ten Sports 
 https://mtv-ply.blogspot.com/p/clp.html?url=https://live.msnetworks.net/ten-sports/master.m3u8
+
+
+#EXTINF:-1 tvg-logo=" " "group-title="f501" ,  Fox 501 
+https://rigiy.st/live-tv?ch=fox-sports-501
