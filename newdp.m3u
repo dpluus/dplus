@@ -1,15 +1,15 @@
 #EXTM3U
 
 
-#EXTINF:-1 tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968850791020x576.jpg", India ‣ Sri Lanka 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRik-byMGMguWd7iJce8w4EWVEWgk7Udkiz9Jp_6kPAbCDuRNrx-8anFwo&s=10", India ‣ Sri Lanka 
 #DPLUS-SHOW
 #DPLUS-TIME:2026-12-24,16:30-18:00 
 https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968850791020x576.jpg", India ‣ Sri Lanka 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRik-byMGMguWd7iJce8w4EWVEWgk7Udkiz9Jp_6kPAbCDuRNrx-8anFwo&s=10", India ‣ Sri Lanka 
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-24,18:00-01:30 
+#DPLUS-TIME:2026-12-24,18:00-23:30 
 #DPLUS-LINK: TNT Sports | go:tnt1 
 #DPLUS-LINK: Willow Cricbuzz | go:tr1
 #DPLUS-LINK: Cricbuzz HD | https://freecdn.st/hembedplayer/csstream1/1/960/540
@@ -20,9 +20,9 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968850791020x576.jpg", Star India Only 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRik-byMGMguWd7iJce8w4EWVEWgk7Udkiz9Jp_6kPAbCDuRNrx-8anFwo&s=10", Star India Only 
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-24,18:00-01:30
+#DPLUS-TIME:2026-12-24,18:00-23:30
 #DPLUS-LINK: Star English |https://sportlink10-ajp.pages.dev/?id=1106
 #DPLUS-LINK: Star Hindi| https://sportlink10-ajp.pages.dev/?id=362
 #DPLUS-LINK: Star Tamil| https://sportlink10-ajp.pages.dev/?id=1124
@@ -108,6 +108,7 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 #DPLUS-SHOW
 #DPLUS-TIME:2026-12-23,21:15-23:59
 #DPLUS-LINK: Live 1 | https://mtv-ply.blogspot.com/p/clp.html?url=https://flv.lauthaitv.cc/live/ahli-nassr-ksasup-khi.flv
+#DPLUS-LINK:  SporTV | go:sptv2
 #DPLUS-LINK: Live 2 | https://mtv-ply.blogspot.com/p/clp.html?url=https://live1080.nyxelledgepipeline.com/live/channel1.m3u8
 #DPLUS-LINK:  Live 3 | https://mtv-ply.blogspot.com/p/j.html?url=https://hwyypull.ncctrials.com/live/stream-746673_lhd.flv
 #DPLUS-LINK: Live 4 | https://sportsonliinne.click/channels/pt/sporttv1.php
