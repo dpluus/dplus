@@ -141,10 +141,11 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQDlbo0UwBrw1M81J40-6ZL7qXUIu1LHWW2gEL6WxSPrMSlI_Fzm6JoogE&s=10" group-title=" ",  South Africa ‣ England
 #DPLUS-SHOW
 #DPLUS-TIME:13:20-23:50
-#DPLUS-LINK: Euro Sports | go:eu
+#DPLUS-LINK: T Sports | go:tsp
 #DPLUS-LINK:  A Sports | go:asports2
 #DPLUS-LINK: All Device Working | https://freecdn.st/hembedplayer/csstream6/1/960/540
 #DPLUS-LINK: Fancode Live |go:fn1
+#DPLUS-LINK: Euro Sports | go:eu
 #DPLUS-LINK:Willow Cricket  | go:tr1
 
 
@@ -152,15 +153,17 @@ https://mtv-ply.blogspot.com/p/j.html?url=https://file.genoads.com/ch1.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8S0ein5nmceNduwiqAmWU4-lGAQnpPDKUIc_WheVU2w&s=10" group-title=" ", Bangladesh ‣ South Africa 
+#EXTINF:-1 tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/newspost/thumbs/1736934744bbl-2024-25-live.jpg " group-title=" ", B B L 
 #DPLUS-SHOW
-#DPLUS-TIME:2026-12-13,21:15-02:00
-#DPLUS-LINK:  Willow Cricket  | go:tr2   
+#DPLUS-TIME:13:30-20:30
 #DPLUS-LINK: Euro Sports |go:eu
+#DPLUS-LINK:  PTV Sports | go:ptv
+#DPLUS-LINK: All Device Working | https://freecdn.st/hembedplayer/csstream3/1/960/540
+#DPLUS-LINK:  Ten Sports | go:10c
+#DPLUS-LINK:  Fox Sports | go:f501
 #DPLUS-LINK:Fancode Live |go:fn2
-#DPLUS-LINK:Cricbuzz | https://freecdn.st/hembedplayer/csstream5/1/960/540
 #DPLUS-LINK: Sky Sports |go:skycri
-#DPLUS-LINK: T Sports |go:tsp
+
 
 
 
